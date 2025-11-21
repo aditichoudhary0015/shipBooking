@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StarDream Cruises</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="text-white text-center bg-cover bg-center h-[400px] relative"
+        style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAGGKfK7IcwLeJJN50r-h5txJzHq2uNWk_1g&s');">
+
+  <!-- Overlay -->
+  <div class="absolute top-0 left-0 w-full h-full bg-black bg-opacity-60 z-10"></div>
+
+  <!-- Animated Heading -->
+  <div class="relative z-20 flex items-center justify-center h-full">
+    <h1 class="text-3xl md:text-5xl font-bold animate-fade-up">Welcome to StarDream Cruises</h1>
+  </div>
+
+</header>
+
+
+  <!-- Intro Section -->
+  <section class="text-center px-6 py-10">
+    <h2 class="text-2xl font-semibold text-red-600 mb-3">Celebrating the Return of Iconic Cruise Brands</h2>
+    <p class="max-w-2xl mx-auto text-gray-700">
+      Experience the timeless grandeur of Dream Cruises and Star Cruises as you set sail on unforgettable voyages across Southeast Asia.
+       Indulge in world-class hospitality, refined elegance, and curated adventures that blend comfort, culture, and discovery — all aboard our floating paradise.
+    </p>
+  </section>
+
+  <!-- Featured Deals -->
+  <section class="px-6 py-10 bg-gray-50">
+  <h2 class="text-2xl font-bold text-center text-red-600 mb-6">Featured Deals</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+    
+    <!-- Deal 1 -->
+    <div class="bg-white rounded shadow p-4 text-center hover:shadow-lg transition duration-300">
+      <div class="overflow-hidden rounded mb-3">
+        <img 
+          src="https://cruiseindustrynews.com/wp-content/uploads/2024/11/RW1-Dubai-E.jpg" 
+          alt="Navigator" 
+          class="w-full h-48 object-cover transform hover:scale-105 transition duration-300"
+        />
+      </div>
+      <h3 class="font-semibold text-lg mb-1">Star Navigator - Keelung</h3>
+      <p class="text-sm text-gray-600 mb-3">Sail beyond exciting horizons</p>
+      <button class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition duration-300">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Deal 2 -->
+    <div class="bg-white rounded shadow p-4 text-center hover:shadow-lg transition duration-300">
+      <div class="overflow-hidden rounded mb-3">
+        <img 
+          src="https://www.singaporestarcruise.com/assets/img/star-scorpio/star-voyager-cruises.webp" 
+          alt="Voyager" 
+          class="w-full h-48 object-cover transform hover:scale-105 transition duration-300"
+        />
+      </div>
+      <h3 class="font-semibold text-lg mb-1">Star Voyager - Singapore</h3>
+      <p class="text-sm text-gray-600 mb-3">Explore Resorts World Cruises</p>
+      <button class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition duration-300">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Deal 3 -->
+    <div class="bg-white rounded shadow p-4 text-center hover:shadow-lg transition duration-300">
+      <div class="overflow-hidden rounded mb-3">
+        <img 
+          src="https://res.klook.com/images/fl_lossy.progressive,q_65/c_fill,w_1200,h_630/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/krnbbfxrqnpbsbrfztej/GentingDreamCruisebyDreamCruises-KlookIndia.jpg" 
+          alt="Genting Dream" 
+          class="w-full h-48 object-cover transform hover:scale-105 transition duration-300"
+        />
+      </div>
+      <h3 class="font-semibold text-lg mb-1">Genting Dream - Resorts World</h3>
+      <p class="text-sm text-gray-600 mb-3">We know Asia best</p>
+      <button class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition duration-300">
+        Book Now
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Key Benefits -->
+  <section class="py-10 px-6">
+    <h2 class="text-2xl font-bold text-center mb-6">Key Benefits</h2>
+    <ul class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto text-center text-sm">
+      <li class="bg-white shadow p-4 rounded">🥂 Welcome Drink</li>
+      <li class="bg-white shadow p-4 rounded">🧳 Priority Check-In</li>
+      <li class="bg-white shadow p-4 rounded">🛏 In-Cabin Amenities</li>
+      <li class="bg-white shadow p-4 rounded">🎭 Designated Seating</li>
+    </ul>
+  </section>
+
+  <!-- Luxury Section -->
+  <section class="px-6 py-10 bg-gray-50 text-center">
+    <h2 class="text-xl text-yellow-600 font-semibold">THE PALACE</h2>
+    <p class="max-w-xl mx-auto text-gray-700 mt-2">
+      We redefine luxury at its finest. Enjoy all-suite spaces, private clubs, and unmatched services.
+    </p>
+    <img src="https://pixievacations.com/wp-content/uploads/2023/02/Disney-Cruise-Line-Wish-Deck-Pools.jpg" alt="Luxury Palace" class="mt-6 mx-auto rounded-lg shadow w-full max-w-3xl">
+  </section>
+
+  <!-- Destinations -->
+  <section class="px-6 py-10">
+  <h2 class="text-2xl font-bold text-center mb-6">Our Destinations</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto text-center">
+    
+    <div class="bg-blue-100 p-4 rounded shadow">
+      <p class="font-semibold mb-2">🇲🇾 Malaysia</p>
+      <img 
+        src="https://cdn.britannica.com/49/102749-050-B4874C95/Kuala-Lumpur-Malaysia.jpg" 
+        alt="Malaysia" 
+        class="w-full h-40 object-cover rounded"
+      >
+    </div>
+
+    <div class="bg-blue-100 p-4 rounded shadow">
+      <p class="font-semibold mb-2">🇸🇬 Singapore</p>
+      <img 
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaeLiK4wG127-UYCKbWea328tRPcpg1eSl1Q&s" 
+        alt="Singapore" 
+        class="w-full h-40 object-cover rounded"
+      >
+    </div>
+
+    <div class="bg-blue-100 p-4 rounded shadow">
+      <p class="font-semibold mb-2">🇰🇷 South Korea</p>
+      <img 
+        src="https://exodus-website.s3.amazonaws.com/uploads/2024/10/Main-image-8-1024x683.jpg" 
+        alt="South Korea" 
+        class="w-full h-40 object-cover rounded"
+      >
+    </div>
+
+    <div class="bg-blue-100 p-4 rounded shadow">
+      <p class="font-semibold mb-2">🇹🇼 Taiwan</p>
+      <img 
+        src="https://www.brookings.edu/wp-content/uploads/2024/04/2022-10-05T000000Z_1862207784_MT1NURPHO000MRUWUZ_RTRMADP_3_TAIWAN-CHINA-1.jpg?quality=75&w=1500" 
+        alt="Taiwan" 
+        class="w-full h-40 object-cover rounded"
+      >
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Video or Promo -->
+  <section class="px-6 py-10 bg-gray-50 text-center">
+    <h2 class="text-xl font-semibold text-red-600 mb-4">Experiences that go beyond.</h2>
+    <p class="mb-4 max-w-2xl mx-auto text-gray-700">Sail beyond the ordinary into unforgettable moments.</p>
+    <video controls class="mx-auto w-full max-w-3xl rounded shadow">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="px-6 py-12">
+  <h2 class="text-2xl font-bold text-center mb-8">Book Last Minute Cruise Deals</h2>
+
+  <div class="flex flex-col md:flex-row items-center justify-center gap-10 max-w-6xl mx-auto">
+    
+    <!-- Cruise Image -->
+    <div class="w-full md:w-1/2">
+      <img 
+        src="https://www.shutterstock.com/image-photo/young-woman-using-smartphone-while-600nw-2557731965.jpg" 
+        alt="Cruise booking banner" 
+        class="w-full h-96 object-cover rounded shadow-lg"
+      />
+    </div>
+
+    <!-- Booking Form -->
+    <form class="w-full md:w-1/2 grid grid-cols-1 gap-4">
+      <input type="text" placeholder="Your Name" class="p-3 border border-gray-300 rounded" required />
+      <input type="text" placeholder="Mobile No." class="p-3 border border-gray-300 rounded" required />
+      <input type="text" placeholder="Nationality" class="p-3 border border-gray-300 rounded" />
+      <input type="email" placeholder="Email Address" class="p-3 border border-gray-300 rounded" />
+      <textarea placeholder="Message or special requests" class="p-3 border border-gray-300 rounded"></textarea>
+      <button type="submit" class="bg-red-600 text-white py-2 rounded hover:bg-red-700 transition duration-300">Continue</button>
+      <p class="text-xs text-gray-500 mt-2">Don’t worry! Your information will be kept confidential.</p>
+    </form>
+    
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white text-center py-6 mt-10">
+    <p>© 2025 StarDream Cruises. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
